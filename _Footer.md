@@ -1,0 +1,1 @@
+![IMG_20250824_102128_714](https://github.com/user-attachments/assets/32756e13-97bd-4715-9d35-2280b660eea4)
